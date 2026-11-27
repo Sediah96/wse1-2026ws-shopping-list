@@ -1,5 +1,6 @@
 punsch
-ibinikipferl
+ibinakipferl
+leberkuchen
 aepfel
 birnen
 orangen
